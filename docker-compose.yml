@@ -1,0 +1,16 @@
+services:
+  nestapp:
+    build: .
+    container_name: nestjs_app
+    restart: always
+    ports:
+      - "3000:3000"
+      - "3001:3001"
+      - "3002:3002"
+      - "5555:5555"
+#    volumes:
+ #     - ./app:/usr/src/app/app
+    environment:
+      NODE_ENV: development
+      # PORT: 3000  # Descomenta y ajusta si tu app necesita otro puerto
+    command: npm run start:dev
