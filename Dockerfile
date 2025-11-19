@@ -2,7 +2,7 @@ FROM node:20-bullseye
 
 WORKDIR /usr/src/app
 
-RUN npm install -g @nestjs/cli
+RUN npm install -g @nestjs/cli@10
 
 RUN test -d app || nest new app -p npm --skip-git --skip-install
 
